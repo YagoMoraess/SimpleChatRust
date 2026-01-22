@@ -1,0 +1,33 @@
+/target
+
+# Rust artifacts
+Cargo.lock
+
+# Runtime
+server.pid
+*.log
+
+# Editor/IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Swap/temp files
+*.swp
+**/*.rs.bk
+
+# Node (if any subprojects)
+node_modules/
+
+# Ignore build output and binaries
+/dist/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# GitHub workflows cache
+.github/workflows*
