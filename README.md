@@ -41,3 +41,7 @@ Cliente GUI:
 ```bash
 cargo run --bin gui_client
 ```
+
+
+## Tela do chat 
+![Short description](src/Images/ClientGui.png)
